@@ -1,0 +1,22 @@
+{
+  "name": "rollup-external-side-effects",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "rolldown#10309 — is a package's sideEffects: false honoured once the module is externalized?",
+  "scripts": {
+    "compare": "node run.mjs",
+    "compare:rollup": "node run.mjs rollup",
+    "compare:rolldown": "node run.mjs rolldown"
+  },
+  "dependencies": {
+    "foo": "file:./deps/foo"
+  },
+  "devDependencies": {
+    "@rollup/plugin-node-resolve": "^16.0.3",
+    "@rollup/pluginutils": "^5.4.0",
+    "rolldown": "1.2.0",
+    "rollup": "4.62.2"
+  },
+  "packageManager": "pnpm@11.9.0"
+}
